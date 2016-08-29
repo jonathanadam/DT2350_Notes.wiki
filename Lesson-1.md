@@ -38,7 +38,7 @@ physiological processes
 * Modular, hierarchical organization
 * Senses organized into primary receiving areas
 * Key role of cerebral cortex in perception (layered structure, 2-3 mm thick)
-**FUN FACT*** The oldest sense is actually olfactory! So they're not in the cerebral cortex, they're just somewhere else. Evidence that this is the earliest sense to develop
+* **FUN FACT*** The oldest sense is actually olfactory! So they're not in the cerebral cortex, they're just somewhere else. Evidence that this is the earliest sense to develop
 * Gray matter vs white matter. Gray is on the outside, and is like the actual computational units; white matter is just connections
 
 ### Neurons
@@ -49,6 +49,17 @@ physiological processes
 	* Dendrites
 * Excitatory vs inhibitory (excitatory electrical goes UP, inhibitory goes down)
 * Synaptic communication: Neurochemical rather than electrical communication. NTs get diffused between synapse and receptors
+
+* You can record these with neural electrical activity
+
+### Chemical basis of neural communication
+* Action potentals - spike generation
+    * Depolarization
+    * Repolarization
+    * Hyperpolarization
+    * Back to rest potential ![Rest potential graph](http://hyperphysics.phy-astr.gsu.edu/hbase/biology/imgbio/actpot4.gif)
+* Na flows into axon; K
+
 
 
 
