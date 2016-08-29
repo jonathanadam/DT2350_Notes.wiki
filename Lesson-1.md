@@ -8,10 +8,10 @@ Think of sensation vs perception. Sensation is a neural activity; perception is 
 
 ## Sensation and perception
 ### Sensation
-	 * Detection of a signal in the environment
-	 * biochemical responses to external stimuli
+* Detection of a signal in the environment
+* biochemical responses to external stimuli
 ### Perception
-	* Organization, identification and interpreation in order to represent, understand and interact with environment
+* Organization, identification and interpreation in order to represent, understand and interact with environment
 
 Stimulus ==> Action/behavior/response
 
