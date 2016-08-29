@@ -27,12 +27,12 @@ psychophysical correlates __physical attributes__ with psychological processes
 physiological processes 
 
 ### History
-__Aristotle (4 BCE)__: mind and soul in heart
-__Galen (2 AD)__: ventricles in brain, spirits flow through them, that's thoughts and emotions
-__Descartes(1630s)__: pineal gland as the seat of soul
-__C. Golgi (1870s)__: Nobel prize in 1906, staining to resolve the structure of the nervous system
-__E. Adrian (1920s)__: Electrophysic recordings from neurons
-__Now__: Network approach, multi-unit recordings
+* __Aristotle (4 BCE)__: mind and soul in heart
+* __Galen (2 AD)__: ventricles in brain, spirits flow through them, that's thoughts and emotions
+* __Descartes(1630s)__: pineal gland as the seat of soul
+* __C. Golgi (1870s)__: Nobel prize in 1906, staining to resolve the structure of the nervous system
+* __E. Adrian (1920s)__: Electrophysic recordings from neurons
+* __Now__: Network approach, multi-unit recordings
 
 ### The brain
 * Modular, hierarchical organization
