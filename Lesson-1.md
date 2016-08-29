@@ -58,7 +58,7 @@ physiological processes
     * Repolarization
     * Hyperpolarization
     * Back to rest potential ![Rest potential graph](http://hyperphysics.phy-astr.gsu.edu/hbase/biology/imgbio/actpot4.gif)
-* Na flows into axon; K
+* Na flows into axon; K flows out of axon; back to resting level
 
 
 
